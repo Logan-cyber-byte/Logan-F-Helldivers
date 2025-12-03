@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  color: #e8e8e8;
+  line-height: 1.7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-header {
+  background: linear-gradient(90deg, #1a1a1a 0%, #2a2a2a 100%);
+  padding: 1.5rem 0;
+  border-bottom: 2px solid #ffcc00;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.nav-bar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.nav-link {
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+}
+
+.nav-link:hover {
+  background: #ffcc00;
+  color: #0a0a0a;
+  transform: translateX(5px);
+}
+
+.main-content {
+  flex: 1;
+  max-width: 1000px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 2rem;
+}
+
+.about-section {
+  background: linear-gradient(135deg, #1a1a1a 0%, #252525 100%);
+  border-left: 5px solid #ffcc00;
+  border-radius: 8px;
+  padding: 3rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.about-section h1 {
+  font-size: 2.8em;
+  color: #ffcc00;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  border-bottom: 2px solid #ffcc00;
+  padding-bottom: 1rem;
+}
+
+.content-block {
+  margin-bottom: 2.5rem;
+}
+
+.content-block:last-child {
+  margin-bottom: 0;
+}
+
+.content-block h2 {
+  font-size: 1.8em;
+  color: #ffcc00;
+  margin-bottom: 1rem;
+  margin-top: 1.5rem;
+}
+
+.content-block p {
+  font-size: 1.05em;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  color: #d4d4d4;
+}
+
+.content-block ul {
+  list-style: none;
+  margin-left: 0;
+  margin-top: 1rem;
+}
+
+.content-block li {
+  padding: 0.8rem 0 0.8rem 2rem;
+  position: relative;
+  color: #d4d4d4;
+  line-height: 1.7;
+}
+
+.content-block li:before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: #ffcc00;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+.content-block a {
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.content-block a:hover {
+  color: #ffffff;
+  border-bottom: 2px solid #ffcc00;
+  text-shadow: 0 0 8px rgba(255, 204, 0, 0.5);
+}
+
+.page-footer {
+  background: linear-gradient(90deg, #1a1a1a 0%, #2a2a2a 100%);
+  color: #888;
+  text-align: center;
+  padding: 2rem;
+  border-top: 2px solid #ffcc00;
+  margin-top: auto;
+  font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 1.5rem;
+  }
+
+  .about-section h1 {
+    font-size: 2em;
+  }
+
+  .content-block h2 {
+    font-size: 1.4em;
+  }
+
+  .main-content {
+    padding: 1rem;
+  }
+
+  .nav-link {
+    font-size: 0.9em;
+  }
+}

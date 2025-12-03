@@ -1,0 +1,137 @@
+:root {
+  --bg: #0f1115;
+  --panel: #171a21;
+  --border: #2a2f3a;
+  --text: #e6e8ee;
+  --muted: #b7bdc9;
+  --accent: #f7d774;
+
+  --armor: #caa56a;
+  --mobility: #7aa2f7;
+  --perk: #9bd3a8;
+  --weight: #f7768e;
+
+  --radius: 10px;
+  --shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+}
+
+.page-header {
+  max-width: 1200px;
+  margin: 32px auto 16px;
+  padding: 0 24px;
+}
+
+.page-header h1 {
+  margin: 0 0 8px;
+}
+
+.page-header p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.table-wrapper {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  padding: 0 24px;
+}
+
+.table-scroll {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow-x: auto;
+}
+
+.gear-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.gear-table th {
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.gear-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  vertical-align: middle;
+}
+
+.gear-table tr:hover td {
+  background: rgba(247,215,116,0.08);
+}
+
+.set-info .set-name {
+  font-weight: 600;
+}
+
+.set-info .set-meta {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.col-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 4px;
+}
+
+.col-img img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: rgba(0, 0, 0, 0.3);
+  padding: 6px;
+}
+
+/* Stat colors */
+.stat-armor { color: var(--armor); }
+.stat-mobility { color: var(--mobility); }
+.stat-perk { color: var(--perk); }
+.stat-weight { color: var(--weight); }
+
+.page-footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.float-home {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 56px;
+      height: 56px;
+      background: #007bff;
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      z-index: 9999;
+      transition: transform 0.15s ease, background 0.15s ease;
+      font-weight: 600;
+      font-size: 20px;
+    }
+    .float-home:hover { transform: translateY(-3px); background:#0056b3; }
+    .float-home:focus { outline: 3px solid rgba(0,123,255,0.3); outline-offset: 2px; }
